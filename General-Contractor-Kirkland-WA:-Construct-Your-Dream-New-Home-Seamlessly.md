@@ -1,6 +1,6 @@
 _**A trusted general contractor can manage your new home construction project effectively. They can easily give you peace of mind by completing your project within the deadline. They will take care of every part of your construction project right from sourcing materials to selecting subcontractors. They will keep you informed about every aspect of a project. They will always keep in touch with you to deliver a beautiful and functional home.**_
 
-![alt](images/64343836626363612d646362362d343239612d383632372d663338393932396238383862/1819e4bbf0dd8223bd2da87c986b3c1fb06acd572d77081376cc6bd8fe38a046.jpeg)
+![alt](https://images.squarespace-cdn.com/content/v1/58fff85debbd1a6b493a40b9/1717697125693-PCJS171S2I6B0PLA7E9D/HM+Custom+Homes+%C2%A9+Anton+Benedikt-2.jpg)
 
 A newly constructed home is very close to the heart of homeowner. It is truly one of the most exciting and significant investments you will ever make in your lifetime. It represents not only your financial commitment but also a personal vision of comfort, luxury, functionality, and lifestyle. You should know turning architectural plans into a finished custom home is a complex process which involves multiple trades, strict timelines, legal requirements, and so many decisions. This is where hiring a professional general contractor becomes utmost necessary. Your [_**General Contractor Kirkland WA**_](https://share.google/6teHLAx2ZibHpy994) will act as a central manager for your home construction project. They will ensure everything goes well from the start to the finish of your project.
 
