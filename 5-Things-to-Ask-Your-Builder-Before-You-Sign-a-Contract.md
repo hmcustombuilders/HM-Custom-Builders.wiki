@@ -2,7 +2,7 @@ Building a dream home is a big deal. You want to find a [Seattle Custom Home Bui
 
 ![alt](https://public-files.gumroad.com/cidk9y0oqjgyg0cli401zh2pn7l9)
 
-1. So What Exactly is Included in the Contract Price?
+**1. So What Exactly is Included in the Contract Price?**
 
 Not all contracts are the same. You should ask the builder to tell you what you get for the price they quote. Does the price include things like permits and design fees? Getting the site ready, landscaping and connecting utilities? You need to know what you get for things, like fixtures and flooring, appliances and finishes. This way, you will not be surprised later. A good builder will tell you how much things cost and where you can make changes if you want to.
 
